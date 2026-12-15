@@ -1,0 +1,7 @@
+---
+title: Cartographer's statement
+subtitle: Soveriegnity, Development, and Protecting tree Hill Farm
+author: Alex Harry
+---
+
+For my final map, I created a poster of Tree Hill Farm (Powhatan's Birthplace) that outlines what Tree Hill Farm is, where it is located, its general history from the original Indigenous inhabitants to the developmental threat posed by Brookfield Residential today, and maps showing its cultural, environmental, urban, and traffic landscapes. I also explain why the site is so important, the efforts being taken by six federally recognized tribes, and recommendations for support. I organized the poster in this order because I believe it presents the most useful information in a way that is understandable and easy to follow. Overall, my poster makes the argument that the mixed housing development scheduled for summer 2027 will not only irreparably damage the historical archaeology and cultural landscape of Tree Hill Farm, particularly given the need for further archaeological work and the fact that development plans overlap with most archaeological zones, but is also an unsuitable place for new development. This is because several treatment plants and oil pipelines are located within a mile of Tree Hill Farm, while already congested traffic will likely worsen as nearby busy lanes feed into the planned development entrance.
